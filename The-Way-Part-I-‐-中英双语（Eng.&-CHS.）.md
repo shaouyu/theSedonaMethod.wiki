@@ -20,7 +20,7 @@ And each Sunday I've been trying to give you something really substantial to wor
 
 *-The first one was "Look up the world."*
 
-Right, that's step number one. And the step number one of the method, isn't it? You've got to want freedom more than you want the world. Let me change that around. That's the way it was originally, but seen it be meaningless to people, so we changed it to you must want freedom more than you want approval or control, while approval control equates to the world. 
+Right, that's step number one. And the step number one of the method, isn't it?** You've got to want freedom more than you want the world.** Let me change that around. That's the way it was originally, but seen it be meaningless to people, so we changed it to you must want freedom more than you want approval or control, while approval control equates to the world. 
 
 But I think it's better put: you must want freedom more than you want the world. And if you do, then what you behavior from there on? Turning your head away from the world and focusing it back on you, doing that which is required to detach you from the world and allow your infinite beingness just to be. So step number one is you've got to want freedom more than you want the world. What was the second Sunday? Do you remember?
 
@@ -28,7 +28,7 @@ But I think it's better put: you must want freedom more than you want the world.
 
 *学生：第一个是“审视世界”。*
 
-莱斯特：对的，那是第一步。是方法的第一步，难道不是吗？你必须想要自由超过想要世界。让我换个说法。原本就是那样说的，但看上去对人们没有实质意义，所以我们把它改成：你必须想要自由超过想要被认同或控制。想要被认同和控制等同于世界。
+莱斯特：对的，那是第一步。是方法的第一步，难道不是吗？**你必须想要自由超过想要世界。**让我换个说法。原本就是那样说的，但看上去对人们没有实质意义，所以我们把它改成：你必须想要自由超过想要被认同或控制。想要被认同和控制等同于世界。
 
 但我觉得还是这样说更好：你必须想要自由超过想要世界。如果你做到了，那么从那时起你的行为会怎样？把你的注意力从世界重新专注回你自己，去做那些将你从世界出离需要做的，允许你的无限存在仅仅去存在。所以第一步就是，你必须想要自由超过想要世界。第二个星期天是什么？你们还记得吗？
 
@@ -80,11 +80,11 @@ If you hear that word allow, that's just the way it happens. Instead of holding 
 
 **6**​
 
-I want to give you another very practical thing that'll help you go free, and it is this: whatever you do, whatever you want now, get it by releasing only. Whatever you want, get it by releasing only. I'm underlining "only". Now I might surprise you because it's so easy; it drops into your lap.
+I want to give you another very practical thing that'll help you go free, and it is this:** whatever you do, whatever you want now, get it by releasing only. **Whatever you want, get it by releasing only. I'm underlining "only". Now I might surprise you because it's so easy; it drops into your lap.
 
 Is there anyone who has not experienced getting something with no effort through releasing? So every one of you has experienced getting something just through releasing, no effort, no doing, just releasing, and it drops into your experience. What's wrong with that? 
 
-我想再给你们一个非常实用的东西帮助你们自由，那就是：无论你们做什么，无论你们当下想要什么，只通过释放获得。无论你想要什么，仅仅只通过释放获得。我强调“只”。你们可能很惊讶，因为这太简单了，从天而降、自然而然。
+我想再给你们一个非常实用的东西帮助你们自由，那就是：**无论你们做什么，无论你们当下想要什么，只通过释放获得。**无论你想要什么，仅仅只通过释放获得。我强调“只”。你们可能很惊讶，因为这太简单了，从天而降、自然而然。
 
 有人还没体验过通过释放毫不费力得到事物的么？所以你们中的每一个人都体验过，只通过释放来得到，不需要努力，不需要做什么，只是释放，它就从天而降成为现实。这有什么问题么？​
 
@@ -114,7 +114,7 @@ And maybe that's why what we need to set up here is a Home Depot, capital H. H f
 
 But this is an assignment, and here you produce everything you want by releasing until it gets to be permanent. When it's permanent, you’re hopefully close to being free. 
 
-我最大的馈赠不是让你获得那些你想要的东西，而是进入你的存在状态。你会移至一个很高很高很高的状态，因为当你通过释放放下，就是放下小我（letting go）交给上帝。真我能做到吗？
+我最大的馈赠不是让你获得那些你想要的东西，而是进入你的存在状态。你会移至一个很高很高很高的状态，因为当你通过释放放下，就是放下小我（letting go）交给上帝。上帝能做到吗？
 
 你需要钱？上帝有钱吗？如果你让他接管，他明天就能给你万亿美金。只是全然容许/交托（a letting），本质上就是放开小我（ego）——我指的是我的身体、头脑。放开自我感，让上帝接管。就是让你身为上帝的一部分，你的存在，来做。很简单对吧？
 
@@ -154,11 +154,11 @@ When you do it enough, you learn to create instantly. That means materializing a
 
 ...They never carry things with them. If they want something, they materialize it. So again, starting today, we get everything we want through releasing. 
 
-And I'd suggest you put up a chart, a sign in your room: Get everything only through releasing. I think you need to really put it up over your mirror where you look at least once in the morning, or wherever it's obvious. Put it up in a very obvious place, because it's obvious that even though you have released more than once and achieved something dropping into your experience, you don't want to remember it. You prefer to do things the hard way, love to grovel. And this will take you out of your hovel of gravel and help you solve all problems.
+And I'd suggest you put up a chart, a sign in your room:** Get everything only through releasing. **I think you need to really put it up over your mirror where you look at least once in the morning, or wherever it's obvious. Put it up in a very obvious place, because it's obvious that even though you have released more than once and achieved something dropping into your experience, you don't want to remember it. You prefer to do things the hard way, love to grovel. And this will take you out of your hovel of gravel and help you solve all problems.
 
 能做到显化物质的人，从不用随身携带东西。如果他们想要某物，显化即可。所以，从今天开始，通过释放获得想要的任何事物。
 
-我建议你们在房间里放一个图表、一个标识：通过释放获得一切。我认为你们真的需要把它放在你们的镜子上，这样你们至少每天早上会看一次。或放到任何显眼的地方。把它放在一个非常显眼的地方，因为即使你们已经不止一次通过释放，达成想要的事从天而降。你都不想记住它。你们更想用困难的方式做事，喜欢陷入困惑。这个会让你们脱离困境，帮你们解决所有问题。
+我建议你们在房间里放一个图表、一个标识：**仅仅通过释放获得一切。**我认为你们真的需要把它放在你们的镜子上，这样你们至少每天早上会看一次。或放到任何显眼的地方。把它放在一个非常显眼的地方，因为即使你们已经不止一次通过释放，达成想要的事从天而降。你都不想记住它。你们更想用困难的方式做事，喜欢陷入困惑。这个会让你们脱离困境，帮你们解决所有问题。
 
 ---
 
